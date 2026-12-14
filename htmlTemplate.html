@@ -1,0 +1,50 @@
+<div style="margin:0;padding:24px 12px;background:#F7F2F1;font-family:Poppins,Arial,Helvetica,sans-serif;color:#1B1212;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:620px;margin:0 auto;background:#FFFFFF;border:1px solid #E2D3D2;">
+    <tr>
+      <td style="background:#C40306;padding:14px 24px;">
+        <p style="margin:0;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#FFFFFF;">M&amp;D South MotoRental</p>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding:24px;">
+
+        <p style="margin:0 0 4px;font-size:20px;line-height:1.3;font-weight:700;color:#1B1212;">{{name}}</p>
+        <p style="margin:0 0 18px;font-size:13px;line-height:1.4;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#C40306;">NEW MOTORCYCLE RENTAL INQUIRY</p>
+
+        <p style="margin:0 0 22px;font-size:14px;line-height:1.7;color:#5C4B4B;">A customer has submitted a motorcycle rental inquiry through your website. Below are the customer's contact information, preferred motorcycle, rental schedule, and delivery details. Please review the information and contact the customer for further coordination.</p>
+
+        <p style="margin:0 0 8px;font-size:12px;line-height:1.4;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8F0205;">CUSTOMER INFORMATION</p>
+        <p style="margin:0 0 6px;font-size:14px;line-height:1.6;color:#1B1212;">• <strong>Name:</strong> {{name}}</p>
+        <p style="margin:0 0 6px;font-size:14px;line-height:1.6;color:#1B1212;">• <strong>Email:</strong> {{email}}</p>
+        <p style="margin:0;font-size:14px;line-height:1.6;color:#1B1212;">• <strong>Phone:</strong> {{phone}}</p>
+
+        <p style="margin:22px 0 8px;padding-top:18px;border-top:1px solid #E2D3D2;font-size:12px;line-height:1.4;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8F0205;">RENTAL DETAILS</p>
+        <p style="margin:0 0 6px;font-size:14px;line-height:1.6;color:#1B1212;">• <strong>Motorcycle:</strong> {{bike}}</p>
+        <p style="margin:0 0 6px;font-size:14px;line-height:1.6;color:#1B1212;">• <strong>Pickup Date:</strong> {{pickupDateLabel}}</p>
+        <p style="margin:0 0 6px;font-size:14px;line-height:1.6;color:#1B1212;">• <strong>Pickup Time:</strong> {{pickupTimeLabel}}</p>
+        <p style="margin:0 0 6px;font-size:14px;line-height:1.6;color:#1B1212;">• <strong>Rental Period:</strong> {{period}}</p>
+        <p style="margin:0;font-size:14px;line-height:1.6;color:#1B1212;">• <strong>Destination:</strong> {{destination}}</p>
+
+        <p style="margin:22px 0 8px;padding-top:18px;border-top:1px solid #E2D3D2;font-size:12px;line-height:1.4;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8F0205;">PICKUP &amp; DELIVERY INFORMATION</p>
+        <p style="margin:0 0 6px;font-size:14px;line-height:1.6;color:#1B1212;">• <strong>Handover Method:</strong> {{handover}}</p>
+        {{#deliveryRows}}
+        <p style="margin:0;font-size:14px;line-height:1.6;color:#1B1212;">• <strong>Delivery Address:</strong> {{address}}</p>
+        {{/deliveryRows}}
+
+        <p style="margin:22px 0 8px;padding-top:18px;border-top:1px solid #E2D3D2;font-size:12px;line-height:1.4;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8F0205;">ADDITIONAL MESSAGE</p>
+        <p style="margin:0;padding:10px 12px;border-left:3px solid #C40306;background:#F7F2F1;font-size:14px;line-height:1.6;color:#1B1212;">{{customerMessage}}</p>
+
+        <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:24px 0 0;">
+          <tr>
+            <td align="center" bgcolor="#C40306" style="border-radius:2px;">
+              <a href="{{view_link}}" target="_blank" rel="noopener noreferrer" role="button" style="display:inline-block;padding:12px 22px;font-family:Poppins,Arial,Helvetica,sans-serif;font-size:14px;font-weight:700;letter-spacing:.02em;color:#FFFFFF;text-decoration:none;">View Inquiry &nbsp;→</a>
+            </td>
+          </tr>
+        </table>
+
+        <p style="margin:22px 0 0;padding-top:14px;border-top:1px solid #E2D3D2;font-size:12px;line-height:1.6;color:#5C4B4B;">This is an automated notification from your motorcycle rental website. Please review the inquiry and contact the customer regarding availability and booking confirmation.</p>
+
+      </td>
+    </tr>
+  </table>
+</div>

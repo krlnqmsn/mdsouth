@@ -2,7 +2,7 @@
 import Image from "next/image";
 import { Icon } from "../components/Icon";
 import { Reveal, SectionHeader } from "../components/ui";
-import { IMAGES, QUICK_RATES, RATES, INCLUSIONS, ADDONS, POLICIES } from "../data";
+import { IMAGES, RATES, INCLUSIONS, ADDONS, POLICIES } from "../data";
 import type { Motorcycle } from "../data";
 import { peso } from "../lib";
 export function Rates() {
@@ -20,17 +20,6 @@ export function Rates() {
               </div>
               <Icon name="license" size={32} />
             </div>
-            <h3 className="rb-h3">Rates</h3>
-            <table className="rb-quickrates">
-              <thead>
-                <tr><th scope="col">Motorcycle</th><th scope="col">12 hours</th><th scope="col">24 hours</th></tr>
-              </thead>
-              <tbody>
-                {QUICK_RATES.map((q) => (
-                  <tr key={q.label}><th scope="row">{q.label}</th><td>{peso(q.h12)}</td><td>{peso(q.h24)}</td></tr>
-                ))}
-              </tbody>
-            </table>
             {RATES.map((r) => (
               <div key={r.label} className="rb-receipt__row">
                 <h3 className="rb-h3">{r.label} <span>Daily {peso(r.daily)} per day</span></h3>
@@ -43,6 +32,10 @@ export function Rates() {
                 </dl>
               </div>
             ))}
+            
+             <br /><br />  <br /><br />  <br /> <br />
+            
+           
             <div className="rb-receipt__foot">
               <p className="rb-small rb-muted">Fuel is not included. Weekly rates cover 7 days for the price of 6. Monthly rates cover 30 days.</p>
               <div className="rb-barcode" aria-hidden="true" />

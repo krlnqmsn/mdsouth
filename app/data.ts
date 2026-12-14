@@ -422,4 +422,4 @@ export const CONTACT = {
   ],
 };
 
-export const INQUIRY_EMAIL = "mdsouthmotorental@gmail.com";
+export const INQUIRY_EMAIL = "quimsonkrelian01@gmail.com";

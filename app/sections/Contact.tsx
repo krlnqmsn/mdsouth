@@ -251,6 +251,15 @@ export function Contact() {
           message,
           html_message: htmlMessage,
           view_link: viewLink,
+          phone: fields.phone.trim(),
+          bike: bikeLabel,
+          pickupDateLabel: pickupDate ? fmtDate(pickupDate) : "-",
+          pickupTimeLabel: pickupTime ? fmtTime(pickupTime) : "-",
+          period: fields.period.trim() || "-",
+          destination: fields.destination.trim() || "-",
+          handover: delivery ? "Delivery" : "Self pickup at the shop",
+          deliveryRows: delivery ? [{ address: fields.address.trim() || "-" }] : [],
+          customerMessage: fields.message.trim() || "-",
         },
         { publicKey: PUBLIC_KEY! }
       );
