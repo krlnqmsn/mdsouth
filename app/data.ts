@@ -91,8 +91,8 @@ export const IMAGES = {
   hero: px(2887804, 1600), // motorcycle parked on open road, water view
   about: "/m&dSouth/aboutUs.jpg", // brand poster with the three scooters
   inclusion: "/m&dSouth/inclusion.jpg", // helmets, raincoats, phone cover and holder
-  acceptedIds: "/m&dSouth/acceptableID.jpeg", // acceptable IDs poster
-  foreignReq: "/m&dSouth/foreignRequirments.jpeg", // foreign nationals requirements poster
+  acceptedIds: "/m&dSouth/acceptIdV2.jpeg", // acceptable IDs poster
+  foreignReq: "/m&dSouth/foreignReV2.jpeg", // foreign nationals requirements poster
   why: px(5661487, 1000), // parked Motorcycle with helmet
   click: pin("736x/8e/af/db/8eafdb52cf5eb81317bc54864a1060fa.jpg"),
   pcx: pin("736x/b1/21/95/b121952373d56053d3aac8c4433e48a5.jpg"),
@@ -173,7 +173,7 @@ export const MOTORCYCLES: Motorcycle[] = [
     cc: 157,
     transmission: "Automatic",
     fuel: "Gasoline",
-    rate: 700,
+    rate: 1200,
     desc: "A premium scooter offering a comfortable ride, spacious storage, and smooth performance. Ideal for city cruising and longer journeys.",
     details: ["30-liter under-seat storage","Unli Mileage within NCR","Deposit ₱250, Refundable","3 days rent 10% off only for daily rate."],
     img: IMAGES.pcx,
@@ -186,7 +186,7 @@ export const MOTORCYCLES: Motorcycle[] = [
     cc: 155,
     transmission: "Automatic",
     fuel: "Gasoline",
-    rate: 700,
+    rate: 1200,
     desc: "Sporty styling meets powerful performance. Perfect for riders who want a more aggressive look and an exciting riding experience.",
     details: ["Spacious under-seat storage","Unli Mileage within NCR","Deposit ₱250, Refundable","3 days rent 10% off only for daily rate."],
     img: IMAGES.aerox,
@@ -300,7 +300,7 @@ export const MOTORCYCLES: Motorcycle[] = [
 
 export const QUICK_RATES: QuickRate[] = [
   { label: "Click", h12: 500, h24: 700 },
-  { label: "PCX and Aerox", h12: 800, h24: 1000 },
+  { label: "PCX and Aerox", h12: 800, h24: 1200 },
   { label: "Peek Season / In demand", h12: 900, h24: 1200 },
 ];
 
@@ -317,7 +317,7 @@ export const RATES: RateRow[] = [
   },
   {
     label: "PCX and Aerox",
-    daily: 1000,
+    daily: 1200,
     discount: "Weekly and Monthly — 10% off discount",
     deposits: [
       { period: "Daily", amount: 250, note: "No down payment needed" },
